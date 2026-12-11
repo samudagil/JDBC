@@ -7,6 +7,21 @@ public class Prestamo {
     private String fecha;
     private int devuelto;
 
+    public Prestamo(int libro_id, String lector, String fecha, int devuelto) {
+        this.libro_id = libro_id;
+        this.lector = lector;
+        this.fecha = fecha;
+        this.devuelto = devuelto;
+    }
+
+    public Prestamo(int id, int libro_id, String lector, String fecha, int devuelto) {
+        this.id = id;
+        this.libro_id = libro_id;
+        this.lector = lector;
+        this.fecha = fecha;
+        this.devuelto = devuelto;
+    }
+
     @Override
     public String toString() {
         return "Prestamo{" +
